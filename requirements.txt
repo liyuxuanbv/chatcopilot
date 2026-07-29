@@ -1,0 +1,31 @@
+# 屏幕捕获与图像处理
+mss>=9.0.0
+opencv-python>=4.9.0
+numpy>=1.26.0
+Pillow>=10.0.0
+
+# OCR
+rapidocr-onnxruntime
+
+# GUI
+PyQt6>=6.6.0
+
+# 数据库（加密可选，Windows上太难装可跳过）
+# pysqlcipher3>=1.2.0  # ← Windows编译困难，先用普通sqlite3
+
+# LLM SDK
+openai>=1.30.0
+anthropic>=0.28.0
+qianfan>=0.3.0
+
+# 配置与工具
+pydantic>=2.7.0
+pydantic-settings>=2.2.0
+python-dotenv>=1.0.0
+
+# 窗口管理（Windows）
+pygetwindow>=0.0.9
+pywin32>=306
+
+# 日志
+loguru>=0.7.0
